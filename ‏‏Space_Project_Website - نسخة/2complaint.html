@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج رفع شكوى أو طلب</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f7f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background-color: #2c3e50;
+            margin: 20px 0;
+        }
+
+        nav {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #fff;
+            background-color: #3498db;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #2980b9;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 0 auto 50px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input[type="text"], input[type="email"], select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        input[type="submit"] {
+            background-color: #2ecc71;
+            color: #fff;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>نموذج رفع شكوى أو طلب رسمي</h1>
+    <hr>
+
+    <nav>
+        <a href="0index.html">الكواكب والنظام الشمسي (الرئيسية)</a>
+        <a href="1video.html">الظواهر والبعثات الكونية</a>
+        <a href="3history.html">تاريخ ونظريات الفلك</a>
+        <a href="2complaint.html">نموذج رفع شكوى او طلب استفسار</a>
+        
+        <li><a href="4conclusion.html">رساله ختاميه بسيطه لموقعنا</a></li>
+    </nav>
+    <hr>
+
+    <form action="/submit-complaint" method="POST">
+
+        <h3>يرجى تعبئة الحقول التالية:</h3>
+        
+        <div>
+            <label for="full-name">الاسم الكامل:</label>
+            <input type="text" id="full-name" name="full-name" required>
+        </div>
+        
+        <div>
+            <label for="email">البريد الإلكتروني للتواصل:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div>
+            <label for="type">اختر نوع الإرسال:</label>
+            <select id="type" name="submission-type">
+                <option value="complaint">شكوى</option>
+                <option value="request">طلب</option>
+                <option value="suggestion">اقتراح</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="details">تفاصيل الشكوى/الطلب:</label>
+            <textarea id="details" name="details" rows="6" required placeholder="اكتب تفاصيل الموضوع بوضوح هنا..."></textarea>
+        </div>
+
+        <div>
+            <input type="submit" value="إرسال الطلب">
+        </div>
+
+    </form>
+
+</body>
+</html>
